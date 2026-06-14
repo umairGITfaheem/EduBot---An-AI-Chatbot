@@ -1,0 +1,10 @@
+The exact sequence you follow for evaluation:
+Step 1 — Share the chatbot with your respondents. Either sit with them in person on your laptop, or if they have Python set up, share the project folder. In-person is easier for an MBA project.
+Step 2 — Ask each respondent to spend 5–10 minutes using the chatbot. Tell them to try all five types of queries — courses, fees, admissions, placements, and recommendation. Ask them to also fill in the profile form and test a recommendation query.
+Step 3 — Once they finish using the chatbot, share the Google Form link and ask them to fill it immediately while the experience is fresh.
+Step 4 — Every interaction they had is automatically logged to interaction_logs.csv in the background.
+Step 5 — After collecting all responses, run evaluate.py for the quantitative metrics and survey_analysis.py for the satisfaction scores.
+
+So the two data sources you'll have for your report are:
+    interaction_logs.csv → response time, confidence, intent distribution
+    survey_responses.csv → user satisfaction ratings and feedback

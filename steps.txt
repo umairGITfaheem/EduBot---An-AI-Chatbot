@@ -1,0 +1,15 @@
+# Create a venv
+python -m venv venv
+
+# Activate it
+Windows (PowerShell): venv\Scripts\Activate.ps1
+Windows (CMD): venv\Scripts\activate
+Mac/Linux: source venv/bin/activate
+
+# Install requirements
+pip install -r requirements.txt (if it fails then do following commands)
+OR
+pip install numpy==2.1.3
+pip install scikit-learn==1.5.2
+pip install pandas==2.2.3
+pip install flask==3.0.3 flask-cors==4.0.1 openpyxl==3.1.5 python-dotenv==1.0.1 ipykernel==6.29.5

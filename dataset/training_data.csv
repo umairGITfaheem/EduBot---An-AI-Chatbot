@@ -1,0 +1,251 @@
+query,intent
+What courses do you offer?,courses
+Tell me about your programs,courses
+Which programs are available?,courses
+What subjects can I study here?,courses
+Do you have an MBA program?,courses
+What is the duration of the MBA course?,courses
+Tell me about BBA course details,courses
+Is there a data science course available?,courses
+What undergraduate programs do you have?,courses
+Can I study finance here?,courses
+What specializations are offered in MBA?,courses
+Are there any part-time courses available?,courses
+Do you offer distance learning programs?,courses
+What is the syllabus for MBA?,courses
+Tell me about the MBA curriculum,courses
+Is there a postgraduate diploma program?,courses
+What are the elective subjects in MBA?,courses
+Do you have a course in digital marketing?,courses
+What is the course structure for BBA?,courses
+How long is the BBA program?,courses
+Are there any short-term certificate courses?,courses
+Do you offer an MCA program?,courses
+What is covered in the MBA finance specialization?,courses
+Tell me about MBA in human resources,courses
+Is there a course in supply chain management?,courses
+Do you have an executive MBA program?,courses
+What are the core subjects in the first year of MBA?,courses
+Tell me about MBA in international business,courses
+Is there a course for working professionals?,courses
+What language courses do you offer?,courses
+What is the fee for MBA?,fees
+How much does the MBA program cost?,fees
+What is the total fee structure?,fees
+Tell me about scholarship amounts,fees
+Are there any hidden charges?,fees
+What is the annual tuition fee?,fees
+How can I pay my fees?,fees
+Is there an EMI option for fees?,fees
+What is the fee for BBA?,fees
+Is the fee different for international students?,fees
+What is the semester-wise fee breakup?,fees
+Are hostel fees included in the course fee?,fees
+What is the registration fee for admission?,fees
+Is there a refund policy for fees?,fees
+How much is the examination fee?,fees
+Are there any additional charges for lab or library?,fees
+What is the total cost of completing the MBA?,fees
+Do you offer fee waivers for meritorious students?,fees
+What is the fee for the distance learning program?,fees
+Can fees be paid in installments?,fees
+Is there a late fee penalty?,fees
+What is the fee structure for the second year?,fees
+Are there any government scholarships available?,fees
+How much is the application form fee?,fees
+What is the fee difference between day and evening batches?,fees
+Is there a discount for early fee payment?,fees
+What is the fee for MBA in finance?,fees
+Are books and study materials included in the fee?,fees
+What is the hostel fee per year?,fees
+How much should I budget for the entire program?,fees
+How do I apply for admission?,admissions
+What is the admission process?,admissions
+What are the eligibility criteria for MBA?,admissions
+When does admission open?,admissions
+What is the last date to apply?,admissions
+What documents are needed for admission?,admissions
+Is there an entrance test for admission?,admissions
+What is the minimum qualification required?,admissions
+How do I fill the application form?,admissions
+Can I apply online for admission?,admissions
+Is CAT score required for MBA admission?,admissions
+Do you accept MAT or XAT scores?,admissions
+What is the minimum percentage required for BBA admission?,admissions
+Is there a direct admission option available?,admissions
+What is the admission procedure for NRI students?,admissions
+When will I receive my admission confirmation?,admissions
+Is there a personal interview round in the admission process?,admissions
+What is the intake capacity for the MBA program?,admissions
+Can I apply if I have a gap year in education?,admissions
+What happens after I submit the application form?,admissions
+Is work experience required for MBA admission?,admissions
+What is the merit-based admission criteria?,admissions
+How are students selected for admission?,admissions
+Can I defer my admission to next year?,admissions
+Is there a lateral entry option?,admissions
+What is the procedure for out-of-state students?,admissions
+Do you conduct group discussion as part of admission?,admissions
+Is there an age limit for MBA admission?,admissions
+Can a diploma holder apply for the BBA program?,admissions
+What is the academic cutoff for admission?,admissions
+What are the placement statistics?,placements
+How many students got placed last year?,placements
+What companies recruit from your campus?,placements
+What is the average salary package offered?,placements
+Tell me about campus placement opportunities,placements
+What is the highest package offered?,placements
+Do you have placement support for MBA?,placements
+Which industries hire from your college?,placements
+Are there internship opportunities available?,placements
+What is the placement rate for graduates?,placements
+Does the college have a dedicated placement cell?,placements
+What is the lowest salary package offered?,placements
+Are there any international placement opportunities?,placements
+What percentage of students get placed on campus?,placements
+How early do placements start after the course?,placements
+Do companies visit campus for recruitment drives?,placements
+What skills do companies look for during placements?,placements
+Is there any pre-placement training provided?,placements
+Which batch had the best placement record?,placements
+What are the top recruiting companies?,placements
+Do alumni help with job referrals?,placements
+Is there a placement guarantee?,placements
+What roles do MBA graduates typically get placed in?,placements
+Are there off-campus placement opportunities?,placements
+How does the placement process work?,placements
+Can I opt out of campus placements?,placements
+What is the placement record for MBA in finance?,placements
+Are startups part of the recruiting companies?,placements
+How do I register for campus placements?,placements
+What support does the college provide after placement?,placements
+Which course is good for someone interested in data analytics?,recommendation
+I have a B.Com degree what course should I do?,recommendation
+What course suits a working professional?,recommendation
+Suggest a course for someone who likes finance,recommendation
+I want to switch to marketing what do you recommend?,recommendation
+What is the best course after BBA?,recommendation
+Which program is suitable for an engineer?,recommendation
+I am interested in entrepreneurship which course helps?,recommendation
+What should I study to get into consulting?,recommendation
+Can you recommend a course based on my interest in technology?,recommendation
+I want a career in banking which course is best?,recommendation
+What course should I choose if I want to work in HR?,recommendation
+I am a science graduate what MBA specialization suits me?,recommendation
+Which program helps in getting into the IT sector?,recommendation
+What course is good for someone with no work experience?,recommendation
+I want to start my own business what should I study?,recommendation
+Which MBA specialization leads to the highest salary?,recommendation
+What course is best for government job aspirants?,recommendation
+I want to work abroad which program helps?,recommendation
+I am interested in healthcare management what should I study?,recommendation
+What is the right course for a fresher from arts background?,recommendation
+Which MBA program is best for women returning to work?,recommendation
+I have five years of sales experience what course adds value?,recommendation
+What course should I do to become a financial analyst?,recommendation
+I want to move into project management which program helps?,recommendation
+Which course suits someone from a family business background?,recommendation
+What program should I choose if I am interested in logistics?,recommendation
+I want a career change from engineering to management what do I do?,recommendation
+What course helps in clearing UPSC or civil services?,recommendation
+Which specialization is good for someone interested in media and communication?,recommendation
+What new courses are being introduced this year?,courses
+Is there a joint degree program available?,courses
+What is the accreditation status of the MBA program?,courses
+Do you offer a dual specialization in MBA?,courses
+What is the difference between MBA and PGDM?,courses
+Is there a specialization in operations management?,courses
+Tell me about the MBA rural management program,courses
+Do you offer any weekend batch for MBA?,courses
+What is the minimum attendance requirement for the course?,courses
+Are online classes available for the program?,courses
+Are there any government scholarships for MBA?,fees
+What is the fee for the executive MBA program?,fees
+Can international students apply for fee concession?,fees
+Is the mess fee separate from the hostel fee?,fees
+What is the total fee for a three-year BBA program?,fees
+Are sports or cultural fees charged separately?,fees
+Is there a fee reduction for meritorious students?,fees
+What is the processing fee for the loan application?,fees
+Do you have tie-ups with banks for education loans?,fees
+How is the fee calculated for repeating a semester?,fees
+What entrance exams are accepted for MBA admission?,admissions
+Is GMAT score accepted for admission?,admissions
+Can final year students apply for admission?,admissions
+What is the admission process for foreign nationals?,admissions
+How many rounds of admission are conducted?,admissions
+Is there a waiting list for admission?,admissions
+Can I change my specialization after admission?,admissions
+What is the procedure for spot admission?,admissions
+Are there reserved seats for management quota?,admissions
+How do I check my admission status online?,admissions
+Does the college offer mock interview sessions for placements?,placements
+What is the average time taken to get placed after graduation?,placements
+Are there any placement drives for BBA students?,placements
+What soft skills training is offered before placements?,placements
+Do finance companies recruit from your campus?,placements
+Are government organizations part of the placement drives?,placements
+What certifications help in getting better placement?,placements
+Is there a placement portal students can register on?,placements
+How does the college rank in terms of placement outcomes?,placements
+Are there any alumni networks that support placements?,placements
+What course is best for someone passionate about education?,recommendation
+I want to work in the social sector which program helps?,recommendation
+Which course is ideal for a career in real estate?,recommendation
+I want to specialize in retail management what should I study?,recommendation
+What program helps someone interested in aviation management?,recommendation
+I am a teacher wanting to move into corporate training what suits me?,recommendation
+What MBA specialization is good for someone from a commerce background?,recommendation
+Which course helps build skills in business analytics?,recommendation
+I want to work in wealth management what should I study?,recommendation
+What program is ideal for someone wanting to work in export-import business?,recommendation
+What is the course fee for MBA in marketing?,fees
+Is there a scholarship for students from rural areas?,fees
+What are the payment modes accepted for fee submission?,fees
+Is there a fee reduction for siblings studying in the same college?,fees
+What is the penalty for delayed fee payment?,fees
+Are there any corporate scholarships available?,fees
+What is the fee for MBA in human resources?,fees
+Is the library fee included in the tuition?,fees
+What is the examination fee for backlog papers?,fees
+Is there a uniform or dress code fee charged separately?,fees
+What certificates are required at the time of admission?,admissions
+Is there a counselling session before admission?,admissions
+Can I get admission without an entrance exam?,admissions
+What is the process for applying for a scholarship at admission?,admissions
+Is there any reservation for sports quota in admissions?,admissions
+How do I know if I am eligible for MBA admission?,admissions
+Are there any entrance coaching programs offered by the college?,admissions
+What is the minimum age for MBA admission?,admissions
+Can I apply for more than one program simultaneously?,admissions
+What is the procedure for cancellation of admission?,admissions
+What is the role of the training and placement cell?,placements
+How many companies visited campus last year?,placements
+What is the median salary package for MBA graduates?,placements
+Are MNCs part of the campus placement drive?,placements
+What is the placement support offered during the second year?,placements
+How do I prepare a resume for campus placements?,placements
+Are there any guaranteed internship placements?,placements
+What industries typically offer the highest packages?,placements
+Is there career counselling available alongside placements?,placements
+What is the placement success rate for MBA in marketing?,placements
+Which course helps me get a promotion in my current job?,recommendation
+What program should I choose to become a business consultant?,recommendation
+I want to work in sustainable business what do I study?,recommendation
+Which course helps someone wanting to work in film or media production management?,recommendation
+What MBA specialization suits someone from a hotel management background?,recommendation
+I want to specialize in sports management what should I study?,recommendation
+What course is best for someone wanting to work in the pharma industry?,recommendation
+I am a nurse wanting to move into hospital administration what course helps?,recommendation
+Which program suits someone interested in event management?,recommendation
+What is the best course for someone wanting to work in the FMCG sector?,recommendation
+What is the difference between MBA and MMS?,courses
+Are there any research programs offered alongside MBA?,courses
+What is the scope of MBA in international business?,courses
+Do you offer any industry-linked courses?,courses
+Is there a specialization in agribusiness management?,courses
+What is the course content for MBA in operations?,courses
+Are there any evening batch MBA programs?,courses
+Do you offer MBA through distance mode?,courses
+What are the new electives added this year?,courses
+Is there a placement-linked MBA program available?,courses
